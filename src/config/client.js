@@ -112,7 +112,7 @@ export const CLIENT = {
       key: 'darkroom',
       name: 'Darkroom',
       href: '/trabaja-conmigo/darkroom',
-      ctaHref: '',
+      ctaHref: 'https://stan.store/Magicalmente/p/-free-dark-room',
       whatsappMessage: 'Hola Roberta, quiero entrar a Darkroom.',
     },
   ],
