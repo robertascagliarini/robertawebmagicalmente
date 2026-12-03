@@ -963,3 +963,247 @@ section.r-sec { border-bottom: none; position: relative; overflow: hidden; }
 .r-footer__cols a:active { opacity: 0.7; }
 .r-footer .r-footer__legal { text-align: center; margin-top: clamp(48px, 7vw, 96px); }
 @media (max-width: 760px) { .r-footer__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ═══════════════════════════════════════════════════════════════
+   LANDING · Reto "Luces. Cámara. Visibilidad." (/reto-de-visibilidad)
+   Same r-* system; .r-butter swaps the fuchsia accent for butter yellow
+   and lets photos keep their warm colour (the challenge's own branding).
+   ═══════════════════════════════════════════════════════════════ */
+.r-butter {
+  --accent:       #F7DC7A;
+  --accent-light: #FBEAB0;
+  --accent-dark:  #E2BE48;
+  --accent-wash:  rgba(247, 220, 122, 0.12);
+  --font-script-reto: 'Pinyon Script', var(--font-script);
+}
+.r-butter .r-photo img { filter: saturate(0.95) contrast(1.04); }
+.rv-pad { padding: clamp(80px, 9vw, 130px) 0; }
+.rv-narrow { max-width: 1100px; }
+
+/* Hero */
+.rv-hero {
+  background:
+    radial-gradient(ellipse at 78% 28%, rgba(247,220,122,0.12), transparent 55%),
+    radial-gradient(ellipse at 10% 90%, rgba(247,220,122,0.06), transparent 50%),
+    var(--primary-deep);
+}
+.rv-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  min-height: calc(100svh - var(--r-header));
+}
+.rv-hero__copy { position: relative; z-index: 2; padding: clamp(48px, 6vw, 96px) 0; }
+.rv-hero__media { position: relative; align-self: stretch; min-height: 520px; }
+.rv-hero__photo {
+  position: absolute; inset: 0; background: transparent;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 26%), linear-gradient(to top, transparent 0, #000 22%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent 0, #000 26%), linear-gradient(to top, transparent 0, #000 22%);
+  mask-composite: intersect;
+}
+.rv-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.rv-title { margin-top: 18px; text-transform: none; letter-spacing: 0; line-height: 1; }
+.rv-title__script { display: flex; flex-wrap: wrap; gap: 0 0.22em; align-items: baseline; }
+.rv-script {
+  font-family: var(--font-script-reto);
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: clamp(60px, 7.4vw, 118px);
+  line-height: 1;
+  color: var(--accent);
+}
+.rv-script--cream { color: var(--cream); }
+.rv-outline {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  font-size: clamp(46px, 6.2vw, 98px);
+  line-height: 0.95;
+  margin-top: 0.08em;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--accent);
+}
+.rv-lead {
+  margin-top: 28px;
+  max-width: 560px;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: clamp(17px, 1.45vw, 21px);
+  line-height: 1.45;
+  color: var(--cream);
+}
+
+/* Problem */
+.rv-quotes { list-style: none; margin-top: clamp(36px, 4vw, 56px); display: grid; gap: clamp(10px, 1.4vw, 18px); }
+.rv-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(26px, 3.1vw, 46px);
+  line-height: 1.12;
+}
+.rv-quote:nth-child(even) { padding-left: clamp(0px, 9vw, 140px); }
+.rv-quote span, .rv-marker {
+  background: linear-gradient(transparent 58%, var(--accent) 58%, var(--accent) 92%, transparent 92%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding: 0 0.08em;
+}
+.rv-statement { margin-top: clamp(56px, 7vw, 100px); max-width: 1000px; }
+.rv-big-copy {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(18px, 1.9vw, 27px);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+.rv-big-copy p + p { margin-top: 1.2em; }
+
+/* Proposal split */
+.rv-split-copy { padding: clamp(56px, 6vw, 96px) clamp(20px, 7vw, 110px); display: flex; flex-direction: column; justify-content: center; }
+.rv-split-copy > * { max-width: 560px; }
+.rv-split-media { position: relative; min-height: clamp(420px, 48vw, 680px); display: flex; align-items: center; justify-content: center; padding: clamp(40px, 5vw, 72px) 16px; }
+.rv-split-media .r-photo { aspect-ratio: 3 / 4 !important; }
+
+/* Folder heading */
+.rv-folder-title {
+  font-size: clamp(24px, 2.6vw, 36px);
+  letter-spacing: -0.05em;
+  line-height: 1;
+  margin-bottom: 1.4em;
+  font-family: var(--font-display);
+}
+
+/* Energy: days */
+.rv-cols { margin-top: 40px; columns: 2 320px; column-gap: clamp(32px, 5vw, 72px); }
+.rv-cols p { break-inside: avoid; }
+.rv-cols p + p { margin-top: 0; }
+@media (max-width: 700px) { .rv-cols p + p { margin-top: 1.25em; } }
+.rv-days { list-style: none; margin-top: clamp(48px, 5vw, 72px); border-top: 1px solid rgba(245,243,239,0.3); }
+.rv-day {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 8px 24px;
+  padding: clamp(16px, 1.8vw, 24px) 0;
+  border-bottom: 1px solid rgba(245,243,239,0.3);
+}
+.rv-day__n { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--neutral); }
+.rv-day__name { color: var(--accent); font-size: clamp(34px, 4.4vw, 64px); }
+.rv-day__verb { font-family: var(--font-hand); font-size: clamp(16px, 1.5vw, 22px); letter-spacing: 0.06em; color: var(--cream); transform: rotate(-1.5deg); text-align: right; }
+
+/* Benefits */
+.rv-benefits { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 7vw, 110px); max-width: 1240px; }
+.rv-benefit__star { font-size: 30px; display: block; margin-bottom: 22px; animation-duration: 9s; }
+.rv-benefit__sub { margin-top: 24px; font-size: clamp(18px, 1.8vw, 26px); }
+
+/* Fit / not fit */
+.rv-fit { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 7vw, 110px); max-width: 1240px; }
+.rv-list { list-style: none; margin-top: 36px; border-top: 1px solid rgba(245,243,239,0.3); }
+.rv-list li {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(245,243,239,0.3);
+  font-size: 17px;
+  line-height: 1.45;
+}
+.rv-mark { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--primary); font-size: 14px; }
+.rv-mark--no { background: transparent; border: 1px solid var(--grey-type); color: var(--neutral); }
+.rv-fit__no { color: var(--neutral); }
+.rv-fit__no h2 { color: var(--cream); }
+.rv-strike { text-decoration: line-through; text-decoration-color: var(--accent); text-decoration-thickness: 0.12em; }
+
+/* Contrast */
+.rv-vs { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: clamp(20px, 3vw, 44px); align-items: center; margin-top: clamp(48px, 6vw, 80px); }
+.rv-vs__card {
+  padding: clamp(28px, 3.2vw, 48px);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: clamp(18px, 1.75vw, 25px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.rv-vs__yes { background: var(--primary); color: var(--accent); box-shadow: var(--shadow-lg); transform: rotate(-1.2deg); }
+.rv-vs__no { border: 1px dashed var(--grey-type); color: var(--grey-type); }
+.rv-vs__or { font-family: var(--font-script-reto); font-size: clamp(52px, 5.4vw, 80px); line-height: 1; text-align: center; }
+
+/* Signup */
+.rv-signup { background: var(--accent); color: var(--primary); }
+.rv-signup .r-display { color: var(--primary); }
+.rv-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: end;
+  max-width: 1000px;
+  margin: clamp(36px, 4vw, 52px) auto 0;
+  text-align: left;
+}
+.rv-field { display: grid; gap: 6px; }
+.rv-field__label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; }
+.rv-input {
+  min-height: 52px;
+  padding: 0 18px;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-md);
+  background: rgba(255,255,255,0.55);
+  color: var(--primary);
+  font: 16px/1.2 var(--font-body);
+  transition: background-color 0.25s var(--r-ease);
+}
+.rv-input:hover { background: rgba(255,255,255,0.75); }
+.rv-input:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; background: #fff; }
+.rv-form__btn { min-height: 52px; }
+.rv-form .r-btn::before { background: var(--cream); }
+.rv-form .r-btn:focus-visible { outline-color: var(--primary); }
+.rv-consent { grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.4; cursor: pointer; }
+.rv-consent input { width: 18px; height: 18px; margin-top: 1px; accent-color: var(--primary); flex: none; }
+.rv-consent a { text-decoration: underline; text-underline-offset: 3px; }
+.rv-consent a:hover, .rv-consent a:focus-visible { text-decoration-thickness: 2px; }
+.rv-form__sent { grid-column: 1 / -1; font-weight: 700; }
+.rv-signup__bye { color: var(--primary); margin-top: clamp(36px, 4vw, 56px); font-size: clamp(44px, 5vw, 72px); }
+
+@media (max-width: 860px) {
+  .rv-hero__grid { grid-template-columns: 1fr; min-height: 0; }
+  .rv-hero__copy { padding: 40px 0 0; }
+  .rv-hero__media { min-height: 0; aspect-ratio: 4 / 5; margin: -10px calc(-1 * clamp(16px, 2.5vw, 36px)) 0; }
+  .rv-hero__photo {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 24%, #000 80%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 24%, #000 80%, transparent 100%);
+  }
+  .rv-script { font-size: 16.5vw; }
+  .rv-outline { font-size: 11.2vw; -webkit-text-stroke-width: 1.5px; }
+  .rv-benefits, .rv-fit { grid-template-columns: 1fr; }
+  .rv-day { grid-template-columns: 1fr; gap: 2px; }
+  .rv-day__verb { text-align: left; }
+  .rv-vs { grid-template-columns: 1fr; }
+  .rv-vs__yes { transform: none; }
+  .rv-form { grid-template-columns: 1fr; }
+}
+
+/* Reto · about + hero bleed */
+@media (min-width: 861px) {
+  .rv-hero__media { margin-right: calc(-1 * clamp(16px, 2.5vw, 36px)); }
+}
+.rv-about { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: center; max-width: 1240px; }
+.rv-about__photo { aspect-ratio: 4 / 5; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); }
+.rv-about__motto { margin-top: 36px; letter-spacing: -0.05em; line-height: 1.05; }
+@media (max-width: 860px) {
+  .rv-about { grid-template-columns: 1fr; }
+}

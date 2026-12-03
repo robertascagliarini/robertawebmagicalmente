@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import RetoVisibilidad from './recursos/RetoVisibilidad.jsx'
+import { CLIENT } from '../config/client.js'
+---
+<BaseLayout
+  title={`Luces. Cámara. Visibilidad. — Reto gratuito de 7 días | ${CLIENT.name}`}
+  description="Reto gratuito de 7 días y 7 piezas de contenido para emprendedoras que en Instagram se muestran solo a medias. Para que tu audiencia vea por fin quién está detrás de tu marca."
+  canonical={`https://${CLIENT.domain}/reto-de-visibilidad`}
+>
+  <RetoVisibilidad client:load />
+</BaseLayout>

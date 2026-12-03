@@ -53,7 +53,7 @@ export const CLIENT = {
   // ── Navigation ────────────────────────────────────────────
   nav: {
     ctaLabel: 'Únete gratis al reto',
-    ctaHref: '/#recursos',
+    ctaHref: '/reto-de-visibilidad',
     // `children` → submenú desplegable. Las anclas llevan "/" para funcionar desde cualquier página.
     links: [
       {
@@ -66,7 +66,7 @@ export const CLIENT = {
       {
         to: '/#recursos', label: 'Recursos gratuitos',
         children: [
-          { to: '/#reto',        label: 'Reto de visibilidad' },
+          { to: '/reto-de-visibilidad', label: 'Reto de visibilidad' },
           { to: '/#consultoria', label: 'Consultoría de visibilidad' },
         ],
       },
@@ -79,7 +79,11 @@ export const CLIENT = {
   // CLAUDE: sustituir por el enlace de inscripción / reserva cuando se defina.
   freebies: {
     reto: {
-      ctaHref: '',
+      ctaHref: '/reto-de-visibilidad', // landing del reto
+      // Formulario de la landing (nombre + email). Pega aquí la URL "action" del
+      // formulario de tu herramienta de email (MailerLite, Kit, Brevo…).
+      // Vacío → al enviar se abre WhatsApp con el nombre y el email.
+      formAction: '',
       whatsappMessage: 'Hola Roberta, quiero unirme gratis al reto de visibilidad.',
     },
     consultoria: {
@@ -120,6 +124,9 @@ export const CLIENT = {
   // CLAUDE: sustituir por fotos reales en /public/brand_assets/ cuando lleguen.
   photos: {
     roberta: '/brand_assets/roberta.jpg',
+    retoSonrisa: '/brand_assets/reto-roberta-sonrisa.jpg',
+    retoSelfie: '/brand_assets/reto-roberta-selfie.jpg',
+    retoSilla: '/brand_assets/reto-roberta-silla.jpg',
   },
 
   // ── UI strings ────────────────────────────────────────────
