@@ -1182,11 +1182,14 @@ section.r-sec { border-bottom: none; position: relative; overflow: hidden; }
 @media (max-width: 860px) {
   .rv-hero__grid { grid-template-columns: 1fr; min-height: 0; }
   .rv-hero__copy { padding: 40px 0 0; }
-  .rv-hero__media { min-height: 0; aspect-ratio: 4 / 5; margin: -10px calc(-1 * clamp(16px, 2.5vw, 36px)) 0; }
+  .rv-hero__media { min-height: 0; aspect-ratio: 4 / 5; margin: 44px 0 48px; }
   .rv-hero__photo {
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 24%, #000 80%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0, #000 24%, #000 80%, transparent 100%);
+    -webkit-mask-image: none; mask-image: none;
+    border-radius: var(--radius-lg, 18px);
+    border: 1px solid var(--accent);
+    box-shadow: 0 0 0 6px rgba(247,220,122,0.08), 0 24px 60px -20px rgba(247,220,122,0.25);
   }
+  .rv-hero__photo img { object-position: 50% 4% !important; }
   .rv-script { font-size: 16.5vw; }
   .rv-outline { font-size: 11.2vw; -webkit-text-stroke-width: 1.5px; }
   .rv-benefits, .rv-fit { grid-template-columns: 1fr; }
