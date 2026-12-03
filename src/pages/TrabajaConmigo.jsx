@@ -1,6 +1,6 @@
 import { getProgram } from '../config/client.js'
 import { Statement, Vol, InlineSparkle } from '../components/rebel/Blocks.jsx'
-import { PlanetTag, Notebook } from '../components/rebel/Objects.jsx'
+import { LilithCard, Notebook } from '../components/rebel/Objects.jsx'
 
 const bms = getProgram('bms')
 const lab = getProgram('lab')
@@ -22,7 +22,12 @@ export default function TrabajaConmigo() {
       <Vol
         first
         title={bms.name}
-        object={<div style={{ width: 'min(440px, 82vw)' }}><PlanetTag label="Black Moon" rotate={-6} /></div>}
+        object={
+          <figure style={{ margin: 0, textAlign: 'center' }}>
+            <LilithCard width="min(250px, 58vw)" rotate={-7} />
+            <figcaption style={{ marginTop: '34px', fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: 'clamp(24px, 2vw, 30px)', color: 'var(--cream)' }}>Black Moon Strategy</figcaption>
+          </figure>
+        }
         cta={{ href: bms.href, label: 'Quiero saber más' }}
       >
         <p>El sistema para construir tu marca personal después de los 40: identidad clara, oferta irresistible y contenido que vende, diseñados a partir de tu carta natal.</p>
@@ -32,8 +37,7 @@ export default function TrabajaConmigo() {
       <Vol
         title={lab.name}
         pink
-        objectSide="left"
-        object={<div style={{ width: 'min(340px, 70vw)', marginLeft: 'clamp(0px, 9vw, 150px)' }}><Notebook label="Content Diary" sub="THE CONTENT LAB" rotate={-5} /></div>}
+        object={<div style={{ width: 'min(340px, 70vw)' }}><Notebook label="The Content Lab" sub="CONTENT DIARY" rotate={-5} /></div>}
         cta={{ href: lab.href, label: 'Quiero entrar al Lab' }}
       >
         <p>El sistema semanal para que tu contenido deje de ser un ejercicio de adivinar, y se convierta en la razón por la que te encuentran, confían en ti y te contratan.</p>
