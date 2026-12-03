@@ -72,6 +72,90 @@ export function Cassette({ label = '', side = 'A', tone = 'light', rotate = -8, 
   )
 }
 
+/** Planet with ring + black-moon shadow and a paper tag (Black Moon Strategy). */
+export function PlanetTag({ label = '', rotate = -8, width = 420 }) {
+  const id = useId().replace(/:/g, '')
+  return (
+    <svg
+      viewBox="0 0 400 330"
+      style={{ width: `min(${width}px, 100%)`, height: 'auto', transform: `rotate(${rotate}deg)`, filter: 'drop-shadow(0 18px 30px rgba(0,0,0,0.45))', overflow: 'visible' }}
+      aria-hidden="true"
+    >
+      <defs>
+        <radialGradient id={`${id}-sph`} cx="38%" cy="34%" r="70%">
+          <stop offset="0%" stopColor="#F5F3EF" />
+          <stop offset="62%" stopColor="#CFCBC4" />
+          <stop offset="100%" stopColor="#8E8A84" />
+        </radialGradient>
+        <clipPath id={`${id}-clip`}><circle cx="200" cy="150" r="104" /></clipPath>
+        <clipPath id={`${id}-front`}><rect x="0" y="150" width="400" height="120" /></clipPath>
+      </defs>
+      {/* stars */}
+      {[[40, 52, 1], [356, 40, 0.8], [372, 236, 1], [28, 250, 0.7], [318, 290, 0.6]].map(([x, y, k]) => (
+        <path key={`${x}-${y}`} transform={`translate(${x} ${y}) scale(${k})`} d="M0 -12 L2.6 -2.6 L12 0 L2.6 2.6 L0 12 L-2.6 2.6 L-12 0 L-2.6 -2.6 Z" fill={x > 300 && y < 60 ? '#EC1F80' : '#F5F3EF'} />
+      ))}
+      {/* ring back */}
+      <ellipse cx="200" cy="150" rx="178" ry="40" fill="none" stroke="#5a5a5a" strokeWidth="9" transform="rotate(-14 200 150)" />
+      {/* sphere + bands + black-moon shadow */}
+      <circle cx="200" cy="150" r="104" fill={`url(#${id}-sph)`} />
+      <g clipPath={`url(#${id}-clip)`}>
+        {[92, 122, 168, 198].map((y, i) => (
+          <path key={y} d={`M80 ${y} Q200 ${y + (i % 2 ? 14 : -12)} 320 ${y}`} stroke="#B3AEA6" strokeWidth={i === 1 ? 10 : 4} fill="none" opacity="0.7" />
+        ))}
+        <circle cx="262" cy="118" r="98" fill="#0A0A0A" opacity="0.88" />
+      </g>
+      <circle cx="200" cy="150" r="104" fill="none" stroke="#BDB9B2" strokeWidth="2" />
+      {/* ring front */}
+      <g transform="rotate(-14 200 150)" clipPath={`url(#${id}-front)`}>
+        <ellipse cx="200" cy="150" rx="178" ry="40" fill="none" stroke="#E9E6E0" strokeWidth="9" />
+        <ellipse cx="200" cy="150" rx="178" ry="40" fill="none" stroke="#EC1F80" strokeWidth="2" strokeDasharray="2 10" />
+      </g>
+      {/* paper tag */}
+      <g transform="rotate(6 250 278)">
+        <line x1="236" y1="214" x2="226" y2="252" stroke="#BDB9B2" strokeWidth="2" />
+        <rect x="150" y="250" width="200" height="58" rx="4" fill="#F5F3EF" stroke="#BDB9B2" strokeWidth="2" />
+        <circle cx="226" cy="262" r="4" fill="none" stroke="#BDB9B2" strokeWidth="2" />
+        <rect x="150" y="296" width="200" height="12" fill="#EC1F80" />
+        <text x="250" y="287" textAnchor="middle" style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontWeight: 600, fontSize: '30px' }} fill="#0A0A0A">{label}</text>
+      </g>
+    </svg>
+  )
+}
+
+/** Spiral notebook — the "Content Diary" (The Content Lab). */
+export function Notebook({ label = '', sub = '', rotate = -6, width = 380 }) {
+  return (
+    <svg
+      viewBox="0 0 320 400"
+      style={{ width: `min(${width}px, 100%)`, height: 'auto', transform: `rotate(${rotate}deg)`, filter: 'drop-shadow(0 18px 30px rgba(0,0,0,0.45))' }}
+      aria-hidden="true"
+    >
+      {/* pages edge */}
+      <rect x="22" y="14" width="284" height="378" rx="10" fill="#E9E6E0" stroke="#BDB9B2" strokeWidth="2" />
+      {/* cover */}
+      <rect x="14" y="8" width="284" height="378" rx="10" fill="#161616" stroke="#3a3a3a" strokeWidth="3" />
+      {/* spiral */}
+      {Array.from({ length: 13 }, (_, i) => 30 + i * 27).map(y => (
+        <g key={y}>
+          <circle cx="34" cy={y} r="5" fill="#0A0A0A" />
+          <path d={`M22 ${y - 7} Q12 ${y} 30 ${y + 3}`} stroke="#CFCBC4" strokeWidth="3" fill="none" strokeLinecap="round" />
+        </g>
+      ))}
+      {/* label */}
+      <rect x="70" y="84" width="200" height="118" rx="6" fill="#F5F3EF" stroke="#BDB9B2" />
+      <text x="170" y="136" textAnchor="middle" style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontWeight: 600, fontSize: '34px' }} fill="#0A0A0A">{label}</text>
+      <line x1="88" y1="152" x2="252" y2="152" stroke="#cfcbc4" />
+      <text x="170" y="180" textAnchor="middle" style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', letterSpacing: '3px' }} fill="#0A0A0A">{sub}</text>
+      {/* sparkle */}
+      <path transform="translate(236 300)" d="M0 -16 L3.4 -3.4 L16 0 L3.4 3.4 L0 16 L-3.4 3.4 L-16 0 L-3.4 -3.4 Z" fill="#EC1F80" />
+      {/* elastic band */}
+      <rect x="266" y="8" width="12" height="378" fill="#EC1F80" />
+      {/* bookmark */}
+      <path d="M120 386 V420 L130 410 L140 420 V386" fill="#EC1F80" transform="translate(0 -14)" />
+    </svg>
+  )
+}
+
 /** Tarot-style card for Lilith, the Black Moon. */
 export function LilithCard({ width = 210, rotate = -8, style }) {
   return (

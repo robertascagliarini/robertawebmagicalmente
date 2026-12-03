@@ -14,7 +14,7 @@ export default function SobreMi() {
     <>
       <AboutIntro
         image={P.roberta}
-        lead="¿Alguna vez te has preguntado por qué, sabiendo tanto y haciendo tan bien tu trabajo, tu negocio no acaba de despegar?"
+        lead={<>Si alguna vez te has preguntado por qué, sabiendo tanto y haciendo tan bien tu trabajo, tu negocio no acaba de despegar… <span className="r-pink">tenemos que conocernos.</span></>}
         cta={{ href: '#historia', label: 'Mi historia ↓' }}
       >
         <p>Hola, soy Roberta. Mentora de marca personal, estratega de contenido, astróloga especializada en astrología psicológica y coach de fortalezas.</p>

@@ -286,7 +286,7 @@ export function Vol({ id, hand, title, children, object, objectSide = 'right', p
   const accent = pink ? 'var(--accent)' : 'var(--cream)'
   const text = (
     <div style={{ padding: 'clamp(56px, 8vw, 120px) clamp(20px, 3.7vw, 53px)' }}>
-      <Reveal><span className="r-hand" style={{ color: accent }}>{hand}</span></Reveal>
+      {hand && <Reveal><span className="r-hand" style={{ color: accent }}>{hand}</span></Reveal>}
       <Reveal delay={60}><h3 className="r-display r-md" style={{ color: accent, fontSize: 'clamp(34px, 3.6vw, 52px)', marginTop: '6px', maxWidth: '560px' }}>{title}</h3></Reveal>
       <Reveal delay={120} className="r-mono-copy" style={{ marginTop: '44px', maxWidth: '528px', fontSize: '14px', color: pink ? 'var(--accent)' : 'var(--cream)' }}>{children}</Reveal>
       {cta && <Reveal delay={180} style={{ marginTop: '40px' }}><Btn href={cta.href} variant={pink ? 'pink' : 'outline'}>{cta.label}</Btn></Reveal>}

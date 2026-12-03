@@ -1,10 +1,9 @@
 import { getProgram } from '../config/client.js'
 import { Statement, Vol, InlineSparkle } from '../components/rebel/Blocks.jsx'
-import { Cassette } from '../components/rebel/Objects.jsx'
+import { PlanetTag, Notebook } from '../components/rebel/Objects.jsx'
 
 const bms = getProgram('bms')
 const lab = getProgram('lab')
-const darkroom = getProgram('darkroom')
 
 export default function TrabajaConmigo() {
   return (
@@ -22,9 +21,8 @@ export default function TrabajaConmigo() {
 
       <Vol
         first
-        hand="Vol. uno"
         title={bms.name}
-        object={<Cassette label="Black Moon" side="A" rotate={-9} />}
+        object={<div style={{ width: 'min(440px, 82vw)' }}><PlanetTag label="Black Moon" rotate={-6} /></div>}
         cta={{ href: bms.href, label: 'Quiero saber más' }}
       >
         <p>El sistema para construir tu marca personal después de los 40: identidad clara, oferta irresistible y contenido que vende, diseñados a partir de tu carta natal.</p>
@@ -32,24 +30,13 @@ export default function TrabajaConmigo() {
       </Vol>
 
       <Vol
-        hand="Vol. dos"
         title={lab.name}
+        pink
         objectSide="left"
-        object={<Cassette label="Content Lab" side="B" rotate={-5} tone="dark" />}
+        object={<div style={{ width: 'min(340px, 70vw)', marginLeft: 'clamp(0px, 9vw, 150px)' }}><Notebook label="Content Diary" sub="THE CONTENT LAB" rotate={-5} /></div>}
         cta={{ href: lab.href, label: 'Quiero entrar al Lab' }}
       >
         <p>El sistema semanal para que tu contenido deje de ser un ejercicio de adivinar, y se convierta en la razón por la que te encuentran, confían en ti y te contratan.</p>
-      </Vol>
-
-      <Vol
-        hand="Vol. tres"
-        title={darkroom.name}
-        pink
-        object={<Cassette label="Darkroom" side="A" rotate={7} />}
-        cta={{ href: darkroom.href, label: 'Quiero entrar a Darkroom' }}
-      >
-        <p>Un canal de Telegram con audios breves, directos, para las mujeres que se niegan a construir un negocio mediocre.</p>
-        <p>Es gratis. Es tuyo. Solo tienes que entrar.</p>
       </Vol>
     </>
   )
