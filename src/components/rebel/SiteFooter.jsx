@@ -12,7 +12,7 @@ const COLUMNS = [
     title: 'Gratis',
     links: [
       { href: CLIENT.freebies.reto.ctaHref, label: 'Reto de visibilidad' },
-      { href: '/#recursos', label: 'Consultoría 30 min' },
+      { href: '/#bio-magnetica', label: 'Bio magnética' },
     ],
   },
   {

@@ -67,7 +67,7 @@ export const CLIENT = {
         to: '/#recursos', label: 'Recursos gratuitos',
         children: [
           { to: '/reto-de-visibilidad', label: 'Reto de visibilidad' },
-          { to: '/#consultoria', label: 'Consultoría de visibilidad' },
+          { to: '/#bio-magnetica', label: 'Bio magnética' },
         ],
       },
       { to: '/sobre-mi', label: 'Sobre mí' },
@@ -84,9 +84,9 @@ export const CLIENT = {
       accessUrl: 'https://stan.store/Magicalmente/p/-free-reto-de-visibilidad',
       whatsappMessage: 'Hola Roberta, quiero unirme gratis al reto de visibilidad.',
     },
-    consultoria: {
-      ctaHref: '',
-      whatsappMessage: 'Hola Roberta, quiero solicitar la consultoría gratuita de 30 minutos.',
+    bio: {
+      ctaHref: 'https://stan.store/Magicalmente/p/-free-perfil-que-atrae-',
+      whatsappMessage: 'Hola Roberta, quiero solicitar la revisión gratuita de mi perfil.',
     },
   },
 

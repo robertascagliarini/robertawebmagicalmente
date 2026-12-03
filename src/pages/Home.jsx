@@ -217,10 +217,11 @@ export default function Home() {
               <div className="r-svc__cta"><Btn href={freebieCta('reto')} variant="dark">Únete gratis al reto →</Btn></div>
             </Reveal>
 
-            <Reveal id="consultoria" delay={100} className="r-free">
-              <div className="r-free__labels"><span>Consultoría de visibilidad</span><span>Instagram</span></div>
-              <p className="r-display r-xl r-free__big">30 minutos <Em>conmigo</Em></p>
-              <div className="r-svc__cta"><Btn href={freebieCta('consultoria')} variant="dark">Solicita tu consultoría gratuita →</Btn></div>
+            <Reveal id="bio-magnetica" delay={100} className="r-free">
+              <div className="r-free__labels"><span>Revisión de perfil gratis</span><span>Instagram</span></div>
+              <h3 className="r-display r-xl r-free__big">Bio <Em>magnética</Em></h3>
+              <p className="r-text r-free__sub">Analizo tu perfil de Instagram y te digo en 3 minutos qué cambiar para atraer clientas cada día.</p>
+              <div className="r-svc__cta"><Btn href={freebieCta('bio')} variant="dark">Solicita tu revisión gratuita →</Btn></div>
             </Reveal>
           </div>
         </div>
