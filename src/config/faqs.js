@@ -18,7 +18,7 @@ export const labFaq = [
 ]
 
 export const darkroomFaq = [
-  { q: '¿Tengo que escuchar todo desde el principio?', a: 'No. Entras y accedes directamente a lo que está activo ahora, incluido el Reto de Visibilidad.' },
+  { q: '¿Tengo que escuchar todo desde el principio?', a: 'No. Entras y accedes directamente a lo que está activo ahora.' },
   { q: '¿Cuánto tiempo tengo que dedicarle?', a: 'Los audios son breves, pensados para encajar en tu día sin que tengas que sacar un hueco especial para ellos.' },
   { q: '¿Es gratis?', a: 'Sí. Es mi compromiso con cada mujer que quiere libertad económica y financiera. Lo cuido y lo nutro igual que cualquier otro espacio de pago. Si en algún momento quieres ir más a fondo con mi acompañamiento personalizado, ahí están Black Moon Strategy y The Content Lab, pero Darkroom no tiene ningún coste ni compromiso.' },
 ]

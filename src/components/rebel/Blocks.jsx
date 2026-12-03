@@ -396,7 +396,7 @@ export function FinalCTA({ title, titleClass = 'r-xl', sub, pink = [], cta, ctaV
 }
 
 // ── Boxes ────────────────────────────────────────────────────────
-export function Boxes({ id, heading, headingDark = false, items, after, cta }) {
+export function Boxes({ id, heading, headingDark = false, items, after, cta, compact = false }) {
   return (
     <section id={id} className="r-sec r-light" style={{ padding: 0 }}>
       {heading && (
@@ -405,7 +405,7 @@ export function Boxes({ id, heading, headingDark = false, items, after, cta }) {
         </div>
       )}
       <div className="r-wrap" style={{ maxWidth: '1160px', padding: 'clamp(70px, 6.5vw, 92px) 16px clamp(70px, 7vw, 100px)' }}>
-        <div className="r-boxes">
+        <div className={`r-boxes${compact ? ' r-boxes--compact' : ''}`}>
           {items.map((b, i) => (
             <Reveal key={i} delay={i * 90} className="r-box">
               <div className="r-box__big">{b.big}</div>

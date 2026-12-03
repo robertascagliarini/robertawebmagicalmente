@@ -674,6 +674,20 @@ section.r-sec { border-bottom: none; position: relative; overflow: hidden; }
 .r-box__big { font-family: var(--font-display); font-weight: 700; font-size: 88px; line-height: 1; }
 .r-box__label { font-family: var(--font-mono); font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase; margin: 18px 0 22px; line-height: 1.7; }
 .r-box__body { font-family: var(--font-mono); font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.9; }
+.r-boxes--compact { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.r-boxes--compact .r-box { padding: 22px 16px 26px; }
+.r-boxes--compact .r-box__big { font-size: 52px; }
+.r-boxes--compact .r-box__label { margin: 12px 0 10px; font-size: 14px; }
+.r-boxes--compact .r-box__body { font-size: 12.5px; line-height: 1.75; }
+@media (max-width: 600px) {
+  .r-boxes--compact { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .r-boxes--compact .r-box { padding: 16px 10px 20px; }
+  .r-boxes--compact .r-box__big { font-size: 40px; }
+  .r-boxes--compact .r-box__label { font-size: 12px; letter-spacing: 0.06em; }
+  .r-boxes--compact .r-box__body { font-size: 11px; letter-spacing: 0.04em; }
+}
+.r-moon-hero { width: min(380px, 72%); aspect-ratio: 1; margin-inline: auto; }
+.r-moon-hero .r-moonbadge { width: 100%; height: 100%; }
 
 /* FAQ */
 .r-faq { border-top: 1px solid currentColor; }
