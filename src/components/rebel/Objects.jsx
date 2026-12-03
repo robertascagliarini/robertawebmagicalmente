@@ -107,7 +107,7 @@ export function Notebook({ label = '', sub = '', rotate = -6, width = 380 }) {
 }
 
 /** Tarot-style card for Lilith, the Black Moon. */
-export function LilithCard({ width = 210, rotate = -8, style, corner = 'L' }) {
+export function LilithCard({ width = 210, rotate = -8, style, top }) {
   return (
     <svg
       viewBox="0 0 220 320"
@@ -116,14 +116,15 @@ export function LilithCard({ width = 210, rotate = -8, style, corner = 'L' }) {
     >
       <rect x="3" y="3" width="214" height="314" rx="14" fill="#F5F3EF" stroke="#0A0A0A" strokeWidth="2" />
       <rect x="18" y="18" width="184" height="284" rx="6" fill="none" stroke="#0A0A0A" strokeWidth="1.5" />
-      <text x="28" y="50" style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: corner.length > 1 ? '22px' : '28px' }} fill="#0A0A0A">{corner}</text>
-      {corner === 'L' && <text x="192" y="290" textAnchor="end" style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '28px' }} fill="#0A0A0A" transform="rotate(180 180 280)">L</text>}
+      <text x="28" y="50" style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '28px' }} fill="#0A0A0A">L</text>
+      <text x="192" y="290" textAnchor="end" style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '28px' }} fill="#0A0A0A" transform="rotate(180 180 280)">L</text>
       {/* crescent (black moon) */}
       <circle cx="110" cy="140" r="54" fill="#0A0A0A" />
       <circle cx="132" cy="126" r="48" fill="#F5F3EF" />
       {/* cross below = Lilith glyph */}
       <path d="M110 196 V246 M88 222 H132" stroke="#EC1F80" strokeWidth="7" strokeLinecap="round" />
       <text x="110" y="284" textAnchor="middle" style={{ fontFamily: 'var(--font-mono)', fontSize: '14px', letterSpacing: '5px' }} fill="#0A0A0A">LILITH</text>
+      {top && <text x="110" y="50" textAnchor="middle" style={{ fontFamily: 'var(--font-mono)', fontSize: '14px', letterSpacing: '5px' }} fill="#0A0A0A">{top}</text>}
     </svg>
   )
 }

@@ -22,7 +22,7 @@ export default function TrabajaConmigo() {
       <Vol
         first
         title={bms.name}
-        object={<LilithCard width="min(250px, 58vw)" rotate={-7} corner="BMS" />}
+        object={<LilithCard width="min(250px, 58vw)" rotate={-7} top="BMS" />}
         cta={{ href: bms.href, label: 'Quiero saber más' }}
       >
         <p>El sistema para construir tu marca personal después de los 40: identidad clara, oferta irresistible y contenido que vende, diseñados a partir de tu carta natal.</p>
