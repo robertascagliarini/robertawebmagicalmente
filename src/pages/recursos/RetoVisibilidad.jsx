@@ -1,5 +1,4 @@
-import { useState } from 'react'
-import { CLIENT, whatsappLink } from '../../config/client.js'
+import { CLIENT } from '../../config/client.js'
 import { Reveal, Photo, Btn, Folder, Polaroid } from '../../components/rebel/Blocks.jsx'
 import { Sparkle } from '../../components/rebel/Objects.jsx'
 
@@ -10,9 +9,8 @@ import { Sparkle } from '../../components/rebel/Objects.jsx'
  * Copy: PDF "Landing Page Luces. Cámara. Visibilidad." de Roberta (sin tocar).
  */
 
-const ACCESS = '#acceso'
+const ACCESS = CLIENT.freebies.reto.accessUrl // inscripción en Stan Store
 const CTA_LABEL = '→ Quiero mi acceso gratis'
-const reto = CLIENT.freebies.reto
 
 const QUOTES = [
   '«Esto ya lo ha dicho otra persona».',
@@ -44,39 +42,6 @@ const NOT_FOR_YOU = [
   'No vas a reservar un rato cada día, durante siete días, para crear y publicar.',
   'Prefieres seguir esperando a sentirte inspirada para aparecer.',
 ]
-
-function SignupForm() {
-  const [sent, setSent] = useState(false)
-
-  // Sin herramienta de email configurada → WhatsApp con los datos
-  const onSubmit = e => {
-    if (reto.formAction) return
-    e.preventDefault()
-    const data = new FormData(e.currentTarget)
-    const msg = `${reto.whatsappMessage} Me llamo ${data.get('name')} y mi email es ${data.get('email')}.`
-    window.open(whatsappLink(msg), '_blank', 'noopener,noreferrer')
-    setSent(true)
-  }
-
-  return (
-    <form className="rv-form" action={reto.formAction || undefined} method="post" onSubmit={onSubmit}>
-      <label className="rv-field">
-        <span className="rv-field__label">Nombre</span>
-        <input className="rv-input" type="text" name="name" autoComplete="given-name" required />
-      </label>
-      <label className="rv-field">
-        <span className="rv-field__label">Email</span>
-        <input className="rv-input" type="email" name="email" autoComplete="email" required />
-      </label>
-      <button type="submit" className="r-btn r-btn--dark rv-form__btn">{CTA_LABEL}</button>
-      <label className="rv-consent">
-        <input type="checkbox" name="privacy" required />
-        <span>He leído y acepto la <a href="/politica-de-privacidad">política de privacidad</a>.</span>
-      </label>
-      {sent && <p className="rv-form__sent" role="status">¡Gracias! Termina tu inscripción en la ventana de WhatsApp.</p>}
-    </form>
-  )
-}
 
 export default function RetoVisibilidad() {
   return (
@@ -247,12 +212,12 @@ export default function RetoVisibilidad() {
         </div>
       </section>
 
-      {/* 10 · Formulario */}
+      {/* 10 · Acceso */}
       <section id="acceso" className="r-sec rv-signup rv-pad">
         <div className="r-wrap" style={{ maxWidth: '1100px', textAlign: 'center' }}>
           <Reveal><h2 className="r-display r-xl">¿Lista para encender la cámara?</h2></Reveal>
-          <Reveal delay={80}><p className="r-sub" style={{ marginTop: '22px' }}>Déjame tu nombre y tu email y te llega al momento el acceso al canal del reto.</p></Reveal>
-          <Reveal delay={140}><SignupForm /></Reveal>
+          <Reveal delay={80}><p className="r-sub" style={{ marginTop: '22px' }}>Apúntate gratis y te llega al momento el acceso al canal del reto.</p></Reveal>
+          <Reveal delay={140} style={{ marginTop: '40px' }}><Btn href={ACCESS} variant="dark">{CTA_LABEL}</Btn></Reveal>
           <Reveal delay={200}><p className="rv-script rv-signup__bye">Nos vemos en Telegram.</p></Reveal>
         </div>
       </section>

@@ -80,10 +80,8 @@ export const CLIENT = {
   freebies: {
     reto: {
       ctaHref: '/reto-de-visibilidad', // landing del reto
-      // Formulario de la landing (nombre + email). Pega aquí la URL "action" del
-      // formulario de tu herramienta de email (MailerLite, Kit, Brevo…).
-      // Vacío → al enviar se abre WhatsApp con el nombre y el email.
-      formAction: '',
+      // Botones de acceso de la landing → inscripción en Stan Store
+      accessUrl: 'https://stan.store/Magicalmente/p/-free-reto-de-visibilidad',
       whatsappMessage: 'Hola Roberta, quiero unirme gratis al reto de visibilidad.',
     },
     consultoria: {
