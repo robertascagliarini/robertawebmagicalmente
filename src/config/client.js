@@ -105,7 +105,7 @@ export const CLIENT = {
       key: 'lab',
       name: 'The Content Lab',
       href: '/trabaja-conmigo/the-content-lab',
-      ctaHref: 'https://stan.store/Magicalmente/p/black-moon-lab',
+      ctaHref: 'https://stan.store/Magicalmente/p/thecontentlab',
       whatsappMessage: 'Hola Roberta, quiero entrar a The Content Lab.',
     },
     {
