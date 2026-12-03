@@ -22,12 +22,7 @@ export default function TrabajaConmigo() {
       <Vol
         first
         title={bms.name}
-        object={
-          <figure style={{ margin: 0, textAlign: 'center' }}>
-            <LilithCard width="min(250px, 58vw)" rotate={-7} />
-            <figcaption style={{ marginTop: '34px', fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: 'clamp(24px, 2vw, 30px)', color: 'var(--cream)' }}>Black Moon Strategy</figcaption>
-          </figure>
-        }
+        object={<LilithCard width="min(250px, 58vw)" rotate={-7} corner="BMS" />}
         cta={{ href: bms.href, label: 'Quiero saber más' }}
       >
         <p>El sistema para construir tu marca personal después de los 40: identidad clara, oferta irresistible y contenido que vende, diseñados a partir de tu carta natal.</p>
