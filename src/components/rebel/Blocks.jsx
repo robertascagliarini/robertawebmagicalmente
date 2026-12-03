@@ -207,13 +207,14 @@ export function Polaroid({ src, rotate = -7, position = '50% 30%' }) {
 }
 
 // ── DarkPhoto ────────────────────────────────────────────────────
-export function DarkPhoto({ image, position = '50% 40%', rightTitle, leftTitle, children, cta }) {
+export function DarkPhoto({ image, position = '50% 40%', rightHand, rightTitle, leftTitle, children, cta }) {
   return (
     <section className="r-sec r-dark" style={{ padding: 'clamp(70px, 7vw, 90px) 0 clamp(70px, 7vw, 90px)' }}>
       <Photo src={image} shade position={position} style={{ position: 'absolute', inset: 0 }} imgStyle={{ filter: 'grayscale(1) contrast(1.2) brightness(0.6)' }} />
       <div className="r-wrap" style={{ position: 'relative', zIndex: 2 }}>
         {rightTitle && (
           <Reveal style={{ textAlign: 'right', marginBottom: 'clamp(100px, 20vw, 320px)', paddingRight: 'clamp(0px, 4vw, 58px)' }}>
+            {rightHand && <span className="r-hand" style={{ marginBottom: '12px' }}>{rightHand}</span>}
             <h2 className="r-display r-xl">
               <span style={{ color: 'var(--cream)' }}>{rightTitle[0]}</span>{' '}
               <br className="r-br" />
@@ -250,9 +251,10 @@ export function WordmarkBand({ children }) {
 }
 
 // ── Folder ───────────────────────────────────────────────────────
-export function Folder({ tab, children, after }) {
+export function Folder({ tab, kicker, children, after }) {
   return (
     <section className="r-sec r-paper r-grain r-grain--strong" style={{ padding: 'clamp(120px, 11vw, 150px) 16px clamp(90px, 9vw, 130px)', borderTop: '1px solid var(--primary)' }}>
+      {kicker && <Reveal style={{ textAlign: 'center', marginBottom: '66px', position: 'relative', zIndex: 1 }}><span className="r-hand" style={{ fontSize: 'clamp(18px, 1.6vw, 24px)' }}>{kicker}</span></Reveal>}
       <Reveal className="r-folder" style={{ maxWidth: '896px', margin: '0 auto', zIndex: 1 }}>
         <div className="r-folder__tab"><span className="r-folder__label">{tab}</span></div>
         <div className="r-mono-copy" style={{ fontSize: '13px', letterSpacing: '0.08em', lineHeight: 1.55, position: 'relative', zIndex: 1 }}>

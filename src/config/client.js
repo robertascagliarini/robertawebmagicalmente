@@ -125,6 +125,8 @@ export const CLIENT = {
     retoSonrisa: '/brand_assets/reto-roberta-sonrisa.jpg',
     retoSelfie: '/brand_assets/reto-roberta-selfie.jpg',
     retoSilla: '/brand_assets/reto-roberta-silla.jpg',
+    // Provisional (Sobre mí · Origen) hasta tener foto de Roberta. NASA, dominio público.
+    eclipse: '/brand_assets/eclipse-sol.jpg',
   },
 
   // ── UI strings ────────────────────────────────────────────

@@ -7,6 +7,8 @@ import { LilithCard, NatalWheel } from '../components/rebel/Objects.jsx'
 
 const P = CLIENT.photos
 
+const Mark = ({ children }) => <span className="r-mark">{children}</span>
+
 export default function SobreMi() {
   return (
     <>
@@ -33,30 +35,36 @@ export default function SobreMi() {
         handAbove="Capítulo uno"
         title="Origen"
         titleClass="r-lg"
-        media={<Polaroid rotate={-6} />}
+        copyClass="r-story"
+        media={<Polaroid src={P.eclipse} rotate={-6} position="50% 50%" />}
       >
-        <p>Estudié lenguas y literaturas extranjeras y me licencié en Dirección de Empresas Turísticas, así que sí, antes de hablar de cartas natales, hablé de negocios, de números, de equipos.</p>
-        <p>Mi primer trabajo me regaló 7 años viajando por el mundo, sumergiéndome en culturas fascinantes y acumulando experiencias que marcaron para siempre mi forma de ver la vida. Y una confesión: los viajes no son un lujo ni un hobby para mí, son parte fundamental de quién soy. Cada vez que llego a un lugar nuevo, lo primero que hago antes de deshacer la maleta es “leer” la energía de ese lugar. Miro su carta, entiendo qué energía se mueve ahí, analizo el terreno antes de pisarlo. No lo puedo evitar, y honestamente, me encanta.</p>
-        <p>Durante más de 27 años gestioné equipos, trabajé en proyectos hoteleros y construí mi propia empresa. Y aunque nadie me lo iba a decir en su momento, todos esos años fueron mi verdadera escuela: ahí entendí cómo funciona un negocio de verdad, cómo se mueve el dinero, cómo se sostiene un equipo, y sobre todo, cómo se sostiene una misma cuando las cosas se complican.</p>
+        <p>Estudié lenguas y literaturas extranjeras y me licencié en <Mark>Dirección de Empresas Turísticas</Mark>, así que sí, antes de hablar de cartas natales, hablé de <strong>negocios, de números, de equipos</strong>.</p>
+        <p>Mi primer trabajo me regaló <Hi>7 años viajando por el mundo</Hi>, sumergiéndome en culturas fascinantes y acumulando experiencias que marcaron para siempre mi forma de ver la vida.</p>
+        <p className="r-pull">Y una confesión: los viajes no son un lujo ni un hobby para mí, son parte fundamental de quién soy.</p>
+        <p>Cada vez que llego a un lugar nuevo, lo primero que hago antes de deshacer la maleta es <span className="r-serif-i">“leer” la energía de ese lugar</span>. Miro su carta, entiendo qué energía se mueve ahí, analizo el terreno antes de pisarlo. No lo puedo evitar, y honestamente, me encanta.</p>
+        <p>Durante más de <Hi>27 años</Hi> gestioné equipos, trabajé en proyectos hoteleros y construí mi propia empresa. Y aunque nadie me lo iba a decir en su momento, <Mark>todos esos años fueron mi verdadera escuela</Mark>: ahí entendí cómo funciona un negocio de verdad, cómo se mueve el dinero, cómo se sostiene un equipo, y sobre todo, <strong>cómo se sostiene una misma cuando las cosas se complican</strong>.</p>
       </Split>
 
-      <Folder tab="Sincronías">
+      <Folder kicker="Capítulo dos" tab="Sincronías">
         <p><Hi>Nieta de un abuelo quiromante y de otro cirujano. Sí, has leído bien.</Hi></p>
-        <p>Desde niña crecí entre dos formas de mirar el mundo que, en teoría, no deberían llevarse bien: la de la bata blanca y el bisturí, y la de las líneas de la mano y lo que no se ve pero se siente.</p>
-        <p>Y en vez de tener que elegir un bando, me quedé con los dos. Por eso hoy no me cuesta nada hablar de estrategia y de energía en la misma frase, sin que me tiemble la voz.</p>
-        <p>Cuando tenía 7 años, mi abuela Enza me regaló mi primer libro importante: <em>Il grande libro della Mitologia</em>. Todavía lo conservo, como un tesoro. Me enganchó desde la primera página, y esos mitos se convirtieron en compañeros silenciosos que me acompañaron durante años, muchas veces sin que yo fuera consciente de ello.</p>
-        <p>Con el tiempo entendí por qué: esos mismos mitos son los arquetipos que hoy uso para ayudarte a encontrar tu identidad de marca.</p>
+        <p>Desde niña crecí entre <Hi>dos formas de mirar el mundo</Hi> que, en teoría, no deberían llevarse bien: la de la bata blanca y el bisturí, y la de las líneas de la mano y lo que no se ve pero se siente.</p>
+        <p>Y en vez de tener que elegir un bando, <Hi>me quedé con los dos</Hi>. Por eso hoy no me cuesta nada hablar de <Hi>estrategia y de energía</Hi> en la misma frase, sin que me tiemble la voz.</p>
+        <p>Cuando tenía 7 años, mi <Hi>abuela Enza</Hi> me regaló mi primer libro importante: <em>Il grande libro della Mitologia</em>. Todavía lo conservo, como un tesoro. Me enganchó desde la primera página, y esos mitos se convirtieron en compañeros silenciosos que me acompañaron durante años, muchas veces sin que yo fuera consciente de ello.</p>
+        <p>Con el tiempo entendí por qué: esos mismos mitos son <Hi>los arquetipos</Hi> que hoy uso para ayudarte a encontrar tu <Hi>identidad de marca</Hi>.</p>
         <p style={{ marginTop: '2.2em' }}><Hi>No es casualidad. Nunca lo es.</Hi></p>
       </Folder>
 
-      <DarkPhoto
-        rightTitle={['Búsqueda', 'Sol en Escorpio']}
-        leftTitle="No te doy solo intuición. Te doy un mapa exacto."
-      >
-        <p>Como buena Sol en Escorpio, siempre sentí una atracción casi magnética hacia lo que hay debajo de la superficie de las personas. Me fascina el comportamiento humano, lo que mueve a alguien a decir sí o a decir no, lo que hay detrás de una decisión.</p>
-        <p>Durante años exploré religiones, textos antiguos, corrientes filosóficas, técnicas de sanación. En paralelo, nunca dejé de lado mi lado más analítico y por eso me formé también como experta en Psicología Positiva.</p>
-        <p>Siempre quise integrar ciencia y sabiduría ancestral para entender de verdad cómo funcionamos y ese cruce de ciencia y energía, de estructura y misterio, es exactamente lo que hoy aplico cuando leo tu carta natal para diseñar tu marca. No te doy solo intuición o inspiración. Te doy un mapa exacto.</p>
-      </DarkPhoto>
+      <div className="r-chapter-darkphoto">
+        <DarkPhoto
+          rightHand="Capítulo tres"
+          rightTitle={['Búsqueda', <span className="r-paren">(Sol en Escorpio)</span>]}
+          leftTitle="No te doy solo intuición. Te doy un mapa exacto."
+        >
+          <p>Como buena Sol en Escorpio, siempre sentí una <Hi>atracción casi magnética</Hi> hacia lo que hay debajo de la superficie de las personas. Me fascina el comportamiento humano, lo que mueve a alguien a decir sí o a decir no, <Mark>lo que hay detrás de una decisión</Mark>.</p>
+          <p>Durante años exploré religiones, textos antiguos, corrientes filosóficas, técnicas de sanación. En paralelo, nunca dejé de lado mi lado más analítico y por eso me formé también como <Hi>experta en Psicología Positiva</Hi>.</p>
+          <p>Siempre quise integrar <Hi>ciencia y sabiduría ancestral</Hi> para entender de verdad cómo funcionamos y ese cruce de ciencia y energía, de estructura y misterio, es exactamente lo que hoy aplico cuando leo tu carta natal para diseñar tu marca. No te doy solo intuición o inspiración. <Mark>Te doy un mapa exacto.</Mark></p>
+        </DarkPhoto>
+      </div>
 
       <PhotoStatement
         title="El giro: ¿y ahora qué?"
