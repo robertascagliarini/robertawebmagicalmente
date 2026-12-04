@@ -102,9 +102,9 @@ export default function RetoVisibilidad() {
       <section className="r-sec r-light" style={{ borderTop: '1px solid var(--primary)' }}>
         <div className="r-split r-split--ruled">
           <div className="rv-split-copy">
-            <Reveal><h2 className="r-display r-md">¿Y si durante 7 días dejaras de guardar ideas ajenas y empezaras a publicar las tuyas?</h2></Reveal>
+            <Reveal><h2 className="r-display r-md">¿Y si durante 7 días dejaras de guardar ideas de otros y empezaras a publicar las tuyas?</h2></Reveal>
             <Reveal delay={120} className="r-body-copy" style={{ marginTop: '36px' }}>
-              <p>Durante una semana voy a ser tu estratega de contenido. Cada día te doy una pieza concreta, con su gancho, su formato y la intención que hay detrás, para que pases de pensar qué podrías publicar a publicarlo.</p>
+              <p>Durante una semana voy a ser tu estratega de contenido. Cada día te doy una pieza concreta con su gancho, su formato y el objetivo que hay detrás, para que pases de pensar qué podrías publicar a publicarlo.</p>
               <p><strong>Siete piezas. Siete cualidades de una marca visible. Y un último día en el que subes a tu propio escenario.</strong></p>
             </Reveal>
             <Reveal delay={180} style={{ marginTop: '40px' }}><Btn href={ACCESS} variant="dark">{CTA_LABEL}</Btn></Reveal>
