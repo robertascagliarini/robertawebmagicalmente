@@ -232,7 +232,7 @@ export default function RetoVisibilidad() {
             <Reveal><h2 className="r-display r-xl">Soy Roberta</h2></Reveal>
             <Reveal delay={100} className="r-body-copy" style={{ marginTop: '32px', fontSize: '17px' }}>
               <p>Después de más de 30 años en el mundo empresarial y más de 5 acompañando personalmente a mujeres emprendedoras en su crecimiento personal y de negocio, me he dado cuenta de algo: la estrategia es fundamental, pero no es lo único.</p>
-              <p>Mi trabajo junta dos mundos que casi siempre van por separado: la estrategia (posicionamiento, comunicación, psicología del consumidor, contenido) y el conocimiento de una misma (identidad energética, fortalezas, ciclos). Puedes aprender cualquier estrategia de marketing, pero necesitas saber traducirla a tu manera de comunicar. Ahí es donde entro yo.</p>
+              <p>Mi trabajo junta dos mundos que casi siempre van por separado: el estratégico (posicionamiento, comunicación, psicología del consumidor, contenido) y el del conocimiento de una misma (identidad energética, fortalezas, ciclos planetarios). Puedes aprender cualquier estrategia de marketing, pero necesitas alinearla a tu forma única de ser. Y ahí es donde entro yo.</p>
             </Reveal>
             <Reveal delay={160}>
               <p className="r-display r-sm rv-about__motto"><span className="rv-marker">La energía orienta. La estrategia organiza. La acción materializa.</span></p>
