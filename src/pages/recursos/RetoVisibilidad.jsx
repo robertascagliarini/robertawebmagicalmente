@@ -110,7 +110,7 @@ export default function RetoVisibilidad() {
             <Reveal delay={180} style={{ marginTop: '40px' }}><Btn href={ACCESS} variant="dark">{CTA_LABEL}</Btn></Reveal>
           </div>
           <div className="rv-split-media">
-            <Polaroid src={CLIENT.photos.retoSelfie} rotate={5} position="50% 18%" />
+            <Polaroid src={CLIENT.photos.retoLibro} rotate={5} position="50% 50%" />
           </div>
         </div>
       </section>
