@@ -110,7 +110,7 @@ export default function RetoVisibilidad() {
             <Reveal delay={180} style={{ marginTop: '40px' }}><Btn href={ACCESS} variant="dark">{CTA_LABEL}</Btn></Reveal>
           </div>
           <div className="rv-split-media">
-            <Polaroid src={CLIENT.photos.retoMovil} rotate={5} position="50% 40%" />
+            <Polaroid src={CLIENT.photos.retoSelfieEstudio} rotate={5} position="50% 22%" />
           </div>
         </div>
       </section>
@@ -226,7 +226,7 @@ export default function RetoVisibilidad() {
       <section className="r-sec r-light rv-pad" style={{ borderTop: '1px solid var(--primary)' }}>
         <div className="r-wrap rv-about">
           <Reveal className="rv-about__media">
-            <Photo src={CLIENT.photos.retoEstudio} alt={`${CLIENT.legalName} sentada en un estudio con un libro rojo`} position="40% 30%" className="rv-about__photo" />
+            <Photo src={CLIENT.photos.retoMovil} alt={`${CLIENT.legalName} tumbada en un sofá del estudio mirando el móvil`} position="35% 45%" className="rv-about__photo" />
           </Reveal>
           <div>
             <Reveal><h2 className="r-display r-xl">Soy Roberta</h2></Reveal>
