@@ -61,7 +61,7 @@ export default function RetoVisibilidad() {
               </h1>
             </Reveal>
             <Reveal delay={160}>
-              <p className="rv-lead">Para emprendedoras que saben mucho, trabajan muy bien y en Instagram se muestran solo a medias. Siete días para que tu audiencia vea por fin quién está detrás de tu marca.</p>
+              <p className="rv-lead">Para emprendedoras que saben mucho, trabajan muy bien, pero en Instagram se muestran solo a medias. Siete días para que tu audiencia vea por fin quién está detrás de tu marca.</p>
             </Reveal>
             <Reveal delay={220} style={{ marginTop: '34px' }}>
               <Btn href={ACCESS} variant="pink">{CTA_LABEL}</Btn>
