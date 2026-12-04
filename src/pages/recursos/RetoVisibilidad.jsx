@@ -117,7 +117,7 @@ export default function RetoVisibilidad() {
 
       {/* 4 · Cómo trabajo */}
       <Folder tab="Cómo trabajo">
-        <h2 className="r-display rv-folder-title">Quien me conoce sabe que a mí me interesa el porqué de cada publicación.</h2>
+        <h2 className="r-display rv-folder-title">Quien me conoce sabe que lo que más me interesa a la hora de publicar es el porqué detrás de la publicación.</h2>
         <p>Cada pieza del reto tiene una función muy concreta: unas trabajan la conexión, otras el posicionamiento, otras la percepción de tu talento o lo memorable que resulta tu marca. Vas a entender qué estás comunicando con cada una y qué puede provocar en quien la ve.</p>
         <p>Y como sé lo que remueve exponerse, también trabajamos lo de dentro: el compromiso para publicar aunque ese día no te apetezca, y la curiosidad para probar sin convertir cada post en un examen sobre tu valor profesional.</p>
         <p className="r-pink">Todo llega en formato audio training a través de un canal privado de Telegram. Le das al play, entiendes la pieza, la adaptas a tu negocio y la publicas.</p>
