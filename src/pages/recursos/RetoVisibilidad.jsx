@@ -226,7 +226,7 @@ export default function RetoVisibilidad() {
       <section className="r-sec r-light rv-pad" style={{ borderTop: '1px solid var(--primary)' }}>
         <div className="r-wrap rv-about">
           <Reveal className="rv-about__media">
-            <Photo src={CLIENT.photos.retoSilla} alt={`${CLIENT.legalName} sentada con un cuaderno rojo`} position="40% 30%" className="rv-about__photo" />
+            <Photo src={CLIENT.photos.retoEstudio} alt={`${CLIENT.legalName} sentada en un estudio con un libro rojo`} position="40% 30%" className="rv-about__photo" />
           </Reveal>
           <div>
             <Reveal><h2 className="r-display r-xl">Soy Roberta</h2></Reveal>
