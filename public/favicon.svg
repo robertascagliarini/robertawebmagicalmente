@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#0A0A0A"/>
+  <defs>
+    <mask id="m">
+      <rect width="100" height="100" fill="#fff"/>
+      <circle cx="64" cy="47" r="31" fill="#000"/>
+    </mask>
+  </defs>
+  <circle cx="48" cy="54" r="30" fill="#EC1F80" mask="url(#m)"/>
+  <path d="M76 10 L79 21 L90 24 L79 27 L76 38 L73 27 L62 24 L73 21 Z" fill="#EC1F80"/>
+</svg>
