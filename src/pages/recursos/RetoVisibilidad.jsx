@@ -206,7 +206,7 @@ export default function RetoVisibilidad() {
           <div className="rv-vs">
             <Reveal className="rv-vs__card rv-vs__yes">Siete días creando piezas concretas, con tus palabras y con una intención clara detrás.</Reveal>
             <Reveal delay={100} className="rv-vs__or">o…</Reveal>
-            <Reveal delay={180} className="rv-vs__card rv-vs__no">Seguir guardando reels de otras, esperando el momento perfecto y preguntándote por qué tu audiencia sabe a qué te dedicas pero no termina de recordarte.</Reveal>
+            <Reveal delay={180} className="rv-vs__card rv-vs__no">Seguir guardando reels de otras, esperando el momento perfecto y preguntándote por qué tu audiencia aún no termina de entender a qué te dedicas.</Reveal>
           </div>
           <Reveal style={{ marginTop: '56px', textAlign: 'center' }}><Btn href={ACCESS} variant="dark">{CTA_LABEL}</Btn></Reveal>
         </div>
