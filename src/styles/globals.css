@@ -1204,7 +1204,7 @@ section.r-sec { border-bottom: none; position: relative; overflow: hidden; }
     border: 1px solid var(--accent);
     box-shadow: 0 0 0 6px rgba(247,220,122,0.08), 0 24px 60px -20px rgba(247,220,122,0.25);
   }
-  .rv-hero__photo img { object-position: 50% 4% !important; }
+  .rv-hero__photo img { object-position: 60% 50% !important; }
   .rv-script { font-size: 16.5vw; }
   .rv-outline { font-size: 11.2vw; -webkit-text-stroke-width: 1.5px; }
   .rv-benefits, .rv-fit { grid-template-columns: 1fr; }

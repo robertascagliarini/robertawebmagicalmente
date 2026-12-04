@@ -68,7 +68,7 @@ export default function RetoVisibilidad() {
             </Reveal>
           </div>
           <div className="rv-hero__media">
-            <Photo src={CLIENT.photos.retoSonrisa} alt={`${CLIENT.legalName} sonriendo con la barbilla apoyada en la mano`} position="50% 28%" className="rv-hero__photo" />
+            <Photo src={CLIENT.photos.retoLibro} alt={`${CLIENT.legalName} en un estudio de grabación, recostada en una silla leyendo un libro`} position="62% 50%" className="rv-hero__photo" />
           </div>
         </div>
       </section>
@@ -110,7 +110,7 @@ export default function RetoVisibilidad() {
             <Reveal delay={180} style={{ marginTop: '40px' }}><Btn href={ACCESS} variant="dark">{CTA_LABEL}</Btn></Reveal>
           </div>
           <div className="rv-split-media">
-            <Polaroid src={CLIENT.photos.retoLibro} rotate={5} position="50% 50%" />
+            <Polaroid src={CLIENT.photos.retoMovil} rotate={5} position="50% 40%" />
           </div>
         </div>
       </section>
