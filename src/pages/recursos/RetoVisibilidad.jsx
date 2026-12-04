@@ -132,7 +132,7 @@ export default function RetoVisibilidad() {
             </h2>
           </Reveal>
           <Reveal delay={120} className="r-body-copy rv-cols">
-            <p>Hasta julio de 2027 tenemos a Júpiter en Leo, y te lo digo tal cual: es una energía maravillosa para cualquier marca que quiera ganar visibilidad. Júpiter expande todo lo que toca, y Leo va de expresarte, crear, disfrutar y dejarte ver. ¿Lo bajamos al marketing? Es el momento de sacar a la luz todo eso que ya tienes dentro y que todavía no estás enseñando.</p>
+            <p>Hasta julio de 2027 tenemos a Júpiter transitando por el signo de Leo, y esto tienes que saberlo: es una energía maravillosa para cualquier marca que quiera ganar visibilidad. Júpiter expande todo lo que toca, y Leo va de expresarte, crear, disfrutar y dejarte ver. ¿Lo bajamos al marketing? Es el momento de sacar a la luz todo eso que ya tienes dentro y que todavía no estás enseñando.</p>
             <p>Es como navegar con viento a favor. El viento ayuda, pero las velas las despliegas tú. Por eso he convertido esa energía en siete cualidades, una por día:</p>
           </Reveal>
           <ol className="rv-days">
